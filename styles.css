@@ -198,6 +198,10 @@ h3 { font: 650 1.28rem/1.24 var(--display); letter-spacing: -0.034em; }
 .cv-heading .button { margin-top: 1.2rem; }
 .cv-section { display: grid; grid-template-columns: 0.8fr 1.8fr; gap: 1rem 1.5rem; margin-top: 2.45rem; padding-top: 1.4rem; border-top: 1px solid var(--rule); }
 .cv-section h2 { font-size: 1.7rem; letter-spacing: -0.04em; }
+.cv-profiles { flex-wrap: wrap; }
+.cv-list { padding-left: 1.2rem; margin: 0; color: var(--muted); }
+.cv-list li + li { margin-top: 0.33rem; }
+.cv-entries .cv-list { margin-block: 0.48rem; }
 .cv-entries article + article { margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--rule); }
 .cv-entries article p { color: var(--muted); margin-top: 0.28rem; }
 .cv-entries article h3 span { display: block; margin-top: 0.24rem; font: 650 0.9rem/1.4 var(--sans); color: #3c5b37; letter-spacing: 0; }
@@ -252,7 +256,8 @@ h3 { font: 650 1.28rem/1.24 var(--display); letter-spacing: -0.034em; }
   .cv-heading { padding: 0 0 0.7rem; background: transparent; border: 0; }
   .cv-heading h1 { font-size: 29pt; }
   .cv-section { margin-top: 0.7rem; padding-top: 0.7rem; }
-  .cv-entries article { break-inside: avoid; }
+  .cv-section h2 { break-after: avoid; }
+  .cv-entries article, .cv-list li { break-inside: avoid; }
   .cv-entries article + article { margin-top: 0.55rem; padding-top: 0.55rem; }
   .cv-page { font-size: 10pt; }
   .cv-page h3 { font-size: 12pt; }

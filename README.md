@@ -13,7 +13,12 @@ GitHub Pages is public for ordinary personal sites. Review the public-facing bio
 
 [GitHub Pages setup documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site)
 
-## Edit the site
+## Edit the live site
+
+1. Open the [repository](https://github.com/mbarbosa23/mbarbosa23.github.io) on GitHub and select the file you want to update.
+2. Click the pencil icon and edit the text. Use **Preview** to check the diff.
+3. Click **Commit changes…**, write a short commit message, and commit directly to `main`. To review several changes together before publishing, commit on a new branch and open a pull request into `main`.
+4. Check the **pages build and deployment** run under **Actions**. After it succeeds, refresh the [live site](https://mbarbosa23.github.io/).
 
 | File | What to edit |
 | --- | --- |
@@ -24,6 +29,6 @@ GitHub Pages is public for ordinary personal sites. Review the public-facing bio
 | `site.js` | Mobile menu and publication filters |
 | `assets/` | Site illustrations, fonts, and font licenses |
 
-To add a journal paper, copy an `article.paper` entry in `publications.html`, enter its citation and DOI URL, and set `data-authorship` to `lead` or `coauthor`. Use the citation year in `data-year` and in the entry’s metadata. The year filter is populated from the entries automatically.
+To add a journal paper, copy an `article.paper` entry in `publications.html`, enter its citation and DOI or publisher URL, and set `data-authorship` to `lead` or `coauthor`. Use the citation year in `data-year` and in the entry’s metadata. The year filter is populated from the entries automatically.
 
 The microscopy and research images are illustrations. The publication page links to publisher or extension records.
